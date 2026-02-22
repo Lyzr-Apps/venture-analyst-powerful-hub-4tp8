@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Research Content", "nodeCategory": "input"},
+    {"id": "research_orchestrator", "type": "Agent", "label": "Research Orchestrator (Manager)", "nodeCategory": "agent"},
+    {"id": "summary_agent", "type": "Agent", "label": "Summary Agent", "nodeCategory": "agent"},
+    {"id": "insight_extractor", "type": "Agent", "label": "Insight Extractor Agent", "nodeCategory": "agent"},
+    {"id": "notes_generator", "type": "Agent", "label": "Notes Generator Agent", "nodeCategory": "agent"},
+    {"id": "qa_agent", "type": "Agent", "label": "Follow-Up Q&A Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Research Brief Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "research_orchestrator"},
+    {"source": "research_orchestrator", "target": "summary_agent"},
+    {"source": "research_orchestrator", "target": "insight_extractor"},
+    {"source": "research_orchestrator", "target": "notes_generator"},
+    {"source": "summary_agent", "target": "output_node"},
+    {"source": "insight_extractor", "target": "output_node"},
+    {"source": "notes_generator", "target": "output_node"},
+    {"source": "input_node", "target": "qa_agent"}
+  ],
+  "agents": {
+    "research_orchestrator": {
+      "agent_id": "699ada384dcab70276dd3a57",
+      "name": "Research Orchestrator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "699ada217f215a49083b6d00",
+        "699ada2132558c5716f1d41b",
+        "699ada2232558c5716f1d41d"
+      ]
+    },
+    "summary_agent": {
+      "agent_id": "699ada217f215a49083b6d00",
+      "name": "Summary Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95
+    },
+    "insight_extractor": {
+      "agent_id": "699ada2132558c5716f1d41b",
+      "name": "Insight Extractor Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1
+    },
+    "notes_generator": {
+      "agent_id": "699ada2232558c5716f1d41d",
+      "name": "Notes Generator Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95
+    },
+    "qa_agent": {
+      "agent_id": "699ada4881cd1b955343e2ff",
+      "name": "Follow-Up Q&A Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "699ad9fee12ce1682031411f",
+      "rag_name": "researchflowdocumentsn1x1"
+    }
+  }
+}

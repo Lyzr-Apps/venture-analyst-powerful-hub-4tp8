@@ -1,0 +1,32 @@
+{
+  "agent_name": "Notes Generator Agent",
+  "agent_id": "699ada2232558c5716f1d41d",
+  "description": "Produces structured notes, actionable takeaways, and assignment-ready outlines formatted for investor prep and learning acceleration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_brief": "string",
+    "actionable_takeaways": ["string"],
+    "structured_outline": "string",
+    "key_quotes_and_data": ["string"],
+    "next_steps": ["string"]
+  },
+  "example_response": {
+    "executive_brief": "Research demonstrates a significant and growing market opportunity in AI-powered solutions for small businesses. Data from 500 companies confirms strong ROI within 6 months, with customer service automation leading adoption. The SME AI market remains largely underserved by major vendors.",
+    "actionable_takeaways": [
+      "1. Prioritize customer service AI as the entry product -- highest proven ROI",
+      "2. Target businesses with 10-50 employees for optimal adoption rates",
+      "3. Build vertical-specific solutions rather than horizontal platforms"
+    ],
+    "structured_outline": "I. Market Overview\n   A. Current AI adoption rates in SMEs\n   B. Growth trajectory (34% YoY)\n   C. Market size and projections\nII. Key Findings\n   A. Revenue impact (72% increase)\n   B. Top use cases by ROI\n   C. Adoption barriers\nIII. Competitive Landscape\n   A. Major player positioning\n   B. SME segment gaps\nIV. Recommendations\n   A. Product strategy\n   B. Go-to-market approach",
+    "key_quotes_and_data": [
+      "72% of small businesses using AI reported increased revenue within 6 months",
+      "Only 12% of small retailers currently use AI for inventory management"
+    ],
+    "next_steps": [
+      "Conduct follow-up interviews with 10 SMEs in target vertical",
+      "Analyze competitor pricing models for SME AI tools"
+    ]
+  }
+}

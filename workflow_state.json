@@ -1,0 +1,24 @@
+{
+  "app_name": "ResearchFlow AI",
+  "description": "Entrepreneur Research Assistant - processes academic papers and market research into comprehensive briefs with summaries, insights, notes, and Q&A",
+  "agent_ids": {
+    "research_orchestrator": "699ada384dcab70276dd3a57",
+    "summary_agent": "699ada217f215a49083b6d00",
+    "insight_extractor": "699ada2132558c5716f1d41b",
+    "notes_generator": "699ada2232558c5716f1d41d",
+    "qa_agent": "699ada4881cd1b955343e2ff"
+  },
+  "rag_ids": {
+    "researchflow_documents": "699ad9fee12ce1682031411f"
+  },
+  "rag_name": "researchflowdocumentsn1x1",
+  "manager_agent_id": "699ada384dcab70276dd3a57",
+  "sub_agent_ids": [
+    "699ada217f215a49083b6d00",
+    "699ada2132558c5716f1d41b",
+    "699ada2232558c5716f1d41d"
+  ],
+  "independent_agent_ids": [
+    "699ada4881cd1b955343e2ff"
+  ]
+}

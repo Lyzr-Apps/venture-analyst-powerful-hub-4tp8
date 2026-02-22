@@ -1,0 +1,21 @@
+{
+  "agent_name": "Follow-Up Q&A Agent",
+  "agent_id": "699ada4881cd1b955343e2ff",
+  "description": "Answers follow-up questions about processed research using uploaded documents as knowledge base; supports deep-dive exploration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_knowledge_base": true,
+  "rag_id": "699ad9fee12ce1682031411f",
+  "rag_name": "researchflowdocumentsn1x1",
+  "response_schema": {
+    "answer": "string",
+    "sources": ["string"],
+    "confidence": "string"
+  },
+  "example_response": {
+    "answer": "According to the uploaded research, the study used a mixed-methods approach combining quantitative surveys of 500 SMEs with 50 qualitative in-depth interviews conducted over a 12-month period.",
+    "sources": ["Section 3.1 - Research Methodology, page 12", "Table 2 - Survey demographics, page 15"],
+    "confidence": "HIGH"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "Follow-Up Q&A Agent",
+  "agent_id": "699ada4881cd1b955343e2ff",
+  "description": "Answers follow-up questions about processed research using uploaded documents as knowledge base; supports deep-dive exploration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "sources": [
+      "string"
+    ],
+    "confidence": "string"
+  },
+  "example_response": {
+    "answer": "sample string",
+    "sources": [
+      "sample string"
+    ],
+    "confidence": "sample string"
+  }
+}

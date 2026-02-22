@@ -1,0 +1,26 @@
+{
+  "agent_name": "Summary Agent",
+  "agent_id": "699ada217f215a49083b6d00",
+  "description": "Generates concise, structured summaries of academic papers and market research, highlighting methodology, findings, and conclusions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overview": "string",
+    "methodology": "string",
+    "key_findings": ["string"],
+    "conclusions": "string",
+    "practical_implications": "string"
+  },
+  "example_response": {
+    "overview": "This research examines the impact of AI on small business operations across 500 companies.",
+    "methodology": "Mixed-methods approach combining surveys of 500 SMEs with 50 in-depth interviews over 12 months.",
+    "key_findings": [
+      "72% of small businesses using AI reported increased revenue within 6 months",
+      "Customer service automation showed the highest ROI among AI applications",
+      "Businesses with fewer than 10 employees faced the steepest adoption barriers"
+    ],
+    "conclusions": "AI adoption significantly benefits small businesses but requires targeted support for micro-enterprises.",
+    "practical_implications": "Entrepreneurs should prioritize customer service AI tools for fastest returns on investment."
+  }
+}

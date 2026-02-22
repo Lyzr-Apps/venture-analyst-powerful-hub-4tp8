@@ -1,0 +1,32 @@
+{
+  "agent_name": "Insight Extractor Agent",
+  "agent_id": "699ada2132558c5716f1d41b",
+  "description": "Identifies and categorizes key insights, market opportunities, competitive signals, and data points relevant to entrepreneurial decision-making",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_opportunities": [{"insight": "string", "relevance": "string", "explanation": "string"}],
+    "competitive_signals": [{"insight": "string", "relevance": "string", "explanation": "string"}],
+    "key_data_points": [{"insight": "string", "relevance": "string", "explanation": "string"}],
+    "strategic_takeaways": [{"insight": "string", "relevance": "string", "explanation": "string"}],
+    "risk_factors": [{"insight": "string", "relevance": "string", "explanation": "string"}]
+  },
+  "example_response": {
+    "market_opportunities": [
+      {"insight": "Underserved market for AI-powered inventory management in retail", "relevance": "HIGH", "explanation": "Only 12% of small retailers use AI for inventory, representing a large addressable market."}
+    ],
+    "competitive_signals": [
+      {"insight": "Major players focusing on enterprise, leaving SME segment open", "relevance": "HIGH", "explanation": "Top 5 AI vendors derive less than 8% of revenue from SMEs."}
+    ],
+    "key_data_points": [
+      {"insight": "AI adoption in SMEs grew 34% year-over-year", "relevance": "HIGH", "explanation": "Rapid growth trajectory indicates strong market demand and timing opportunity."}
+    ],
+    "strategic_takeaways": [
+      {"insight": "Focus on vertical-specific AI solutions for faster product-market fit", "relevance": "HIGH", "explanation": "Vertical solutions showed 3x higher adoption rates than horizontal platforms."}
+    ],
+    "risk_factors": [
+      {"insight": "Data privacy regulations may increase compliance costs", "relevance": "MEDIUM", "explanation": "Upcoming EU and US regulations could add 15-20% to operational costs."}
+    ]
+  }
+}

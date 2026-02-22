@@ -1,0 +1,130 @@
+{
+  "agent_name": "Research Orchestrator",
+  "agent_id": "699ada384dcab70276dd3a57",
+  "description": "Coordinates the summarization, insight extraction, and note generation sub-agents; aggregates their outputs into a unified research brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "overview": "string",
+      "methodology": "string",
+      "key_findings": [
+        "string"
+      ],
+      "conclusions": "string",
+      "practical_implications": "string"
+    },
+    "insights": {
+      "market_opportunities": [
+        {
+          "insight": "string",
+          "relevance": "string",
+          "explanation": "string"
+        }
+      ],
+      "competitive_signals": [
+        {
+          "insight": "string",
+          "relevance": "string",
+          "explanation": "string"
+        }
+      ],
+      "key_data_points": [
+        {
+          "insight": "string",
+          "relevance": "string",
+          "explanation": "string"
+        }
+      ],
+      "strategic_takeaways": [
+        {
+          "insight": "string",
+          "relevance": "string",
+          "explanation": "string"
+        }
+      ],
+      "risk_factors": [
+        {
+          "insight": "string",
+          "relevance": "string",
+          "explanation": "string"
+        }
+      ]
+    },
+    "notes": {
+      "executive_brief": "string",
+      "actionable_takeaways": [
+        "string"
+      ],
+      "structured_outline": "string",
+      "key_quotes_and_data": [
+        "string"
+      ],
+      "next_steps": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "summary": {
+      "overview": "sample string",
+      "methodology": "sample string",
+      "key_findings": [
+        "sample string"
+      ],
+      "conclusions": "sample string",
+      "practical_implications": "sample string"
+    },
+    "insights": {
+      "market_opportunities": [
+        {
+          "insight": "sample string",
+          "relevance": "sample string",
+          "explanation": "sample string"
+        }
+      ],
+      "competitive_signals": [
+        {
+          "insight": "sample string",
+          "relevance": "sample string",
+          "explanation": "sample string"
+        }
+      ],
+      "key_data_points": [
+        {
+          "insight": "sample string",
+          "relevance": "sample string",
+          "explanation": "sample string"
+        }
+      ],
+      "strategic_takeaways": [
+        {
+          "insight": "sample string",
+          "relevance": "sample string",
+          "explanation": "sample string"
+        }
+      ],
+      "risk_factors": [
+        {
+          "insight": "sample string",
+          "relevance": "sample string",
+          "explanation": "sample string"
+        }
+      ]
+    },
+    "notes": {
+      "executive_brief": "sample string",
+      "actionable_takeaways": [
+        "sample string"
+      ],
+      "structured_outline": "sample string",
+      "key_quotes_and_data": [
+        "sample string"
+      ],
+      "next_steps": [
+        "sample string"
+      ]
+    }
+  }
+}
